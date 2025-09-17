@@ -1,0 +1,36 @@
+# Laravel & PHP
+/vendor/
+/node_modules/
+/.idea/
+/.vscode/
+/.phpunit.result.cache
+.phpunit.cache/
+/.env
+/.env.*
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+composer.lock
+/public/storage
+/storage/*.key
+/storage/app/public
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*
+
+# Coverage / Reports
+coverage/
+.clover
+.php-cs-fixer.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project exclude paths
+/storage/app/
+/storage/framework/
